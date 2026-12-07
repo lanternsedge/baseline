@@ -1,11 +1,7 @@
 {
- "lastChecked": "2026-11-30",
+ "lastChecked": "2026-12-07",
  "note": "Master list of tour-level events. Source: official ATP and WTA calendars (checked weekly). Dates are Monday-to-Sunday tournament weeks unless a longer span is known.",
  "events": [
-  {"tour":"ATP","name":"Swiss Indoors","city":"Basel","country":"Switzerland","category":"ATP 500","surface":"Indoor hard","start":"2026-10-26","end":"2026-11-01","aliases":["Basel","Swiss Indoors Basel"]},
-  {"tour":"ATP","name":"Vienna Open","city":"Vienna","country":"Austria","category":"ATP 500","surface":"Indoor hard","start":"2026-10-26","end":"2026-11-01","aliases":["Erste Bank Open","Vienna"]},
-  {"tour":"WTA","name":"Pan Pacific Open","city":"Tokyo","country":"Japan","category":"WTA 500","surface":"Hard","start":"2026-10-26","end":"2026-11-01","aliases":["Toray Pan Pacific Open","Tokyo"]},
-  {"tour":"WTA","name":"Guangzhou Open","city":"Guangzhou","country":"China","category":"WTA 250","surface":"Hard","start":"2026-10-26","end":"2026-11-01","aliases":["Guangzhou"]},
   {"tour":"ATP","name":"Paris Masters","city":"Paris","country":"France","category":"ATP Masters 1000","surface":"Indoor hard","start":"2026-11-02","end":"2026-11-08","aliases":["Rolex Paris Masters","Paris"]},
   {"tour":"WTA","name":"Hong Kong Open","city":"Hong Kong","country":"China","category":"WTA 250","surface":"Hard","start":"2026-11-02","end":"2026-11-08","aliases":["Hong Kong Tennis Open","Hong Kong"]},
   {"tour":"WTA","name":"Chennai Open","city":"Chennai","country":"India","category":"WTA 250","surface":"Hard","start":"2026-11-02","end":"2026-11-08","aliases":["Chennai"]},
