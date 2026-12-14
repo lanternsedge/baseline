@@ -1,10 +1,7 @@
 {
- "lastChecked": "2026-12-07",
+ "lastChecked": "2026-12-14",
  "note": "Master list of tour-level events. Source: official ATP and WTA calendars (checked weekly). Dates are Monday-to-Sunday tournament weeks unless a longer span is known.",
  "events": [
-  {"tour":"ATP","name":"Paris Masters","city":"Paris","country":"France","category":"ATP Masters 1000","surface":"Indoor hard","start":"2026-11-02","end":"2026-11-08","aliases":["Rolex Paris Masters","Paris"]},
-  {"tour":"WTA","name":"Hong Kong Open","city":"Hong Kong","country":"China","category":"WTA 250","surface":"Hard","start":"2026-11-02","end":"2026-11-08","aliases":["Hong Kong Tennis Open","Hong Kong"]},
-  {"tour":"WTA","name":"Chennai Open","city":"Chennai","country":"India","category":"WTA 250","surface":"Hard","start":"2026-11-02","end":"2026-11-08","aliases":["Chennai"]},
   {"tour":"ATP","name":"Stockholm Open","city":"Stockholm","country":"Sweden","category":"ATP 250","surface":"Indoor hard","start":"2026-11-08","end":"2026-11-14","aliases":["Stockholm","BNP Paribas Nordic Open"]},
   {"tour":"WTA","name":"WTA Finals","city":"Indian Wells","country":"USA","category":"Year-end finals","surface":"Hard","start":"2026-11-08","end":"2026-11-15","aliases":["WTA Finals Indian Wells"]},
   {"tour":"ATP","name":"Nitto ATP Finals","city":"Turin","country":"Italy","category":"Year-end finals","surface":"Indoor hard","start":"2026-11-15","end":"2026-11-22","aliases":["ATP Finals","Turin"]},
@@ -13,13 +10,21 @@
   {"tour":"WTA","name":"United Cup","city":"Perth / Sydney","country":"Australia","category":"Team event","surface":"Hard","start":"2027-01-01","end":"2027-01-10","aliases":["United Cup","Perth","Sydney"]},
   {"tour":"ATP","name":"Brisbane International","city":"Brisbane","country":"Australia","category":"ATP 250","surface":"Hard","start":"2027-01-04","end":"2027-01-10","aliases":["Brisbane International presented by ANZ","Brisbane"]},
   {"tour":"ATP","name":"Hong Kong Tennis Open","city":"Hong Kong","country":"China","category":"ATP 250","surface":"Hard","start":"2027-01-04","end":"2027-01-10","aliases":["Bank of China Hong Kong Tennis Open","Hong Kong"]},
-  {"tour":"WTA","name":"Brisbane International","city":"Brisbane","country":"Australia","category":"WTA 500","surface":"Hard","start":"2027-01-04","end":"2027-01-10","aliases":["Brisbane International presented by ANZ","Brisbane"]},
   {"tour":"WTA","name":"ASB Classic","city":"Auckland","country":"New Zealand","category":"WTA 250","surface":"Hard","start":"2027-01-04","end":"2027-01-10","aliases":["Auckland","ASB Classic Auckland"]},
-  {"tour":"ATP","name":"Adelaide International","city":"Adelaide","country":"Australia","category":"ATP 250","surface":"Hard","start":"2027-01-11","end":"2027-01-16","aliases":["Adelaide"]},
+  {"tour":"WTA","name":"Brisbane International","city":"Brisbane","country":"Australia","category":"WTA 500","surface":"Hard","start":"2027-01-04","end":"2027-01-10","aliases":["Brisbane International presented by ANZ","Brisbane"]},
   {"tour":"ATP","name":"ASB Classic","city":"Auckland","country":"New Zealand","category":"ATP 250","surface":"Hard","start":"2027-01-11","end":"2027-01-16","aliases":["Auckland","ASB Classic Auckland"]},
+  {"tour":"ATP","name":"Adelaide International","city":"Adelaide","country":"Australia","category":"ATP 250","surface":"Hard","start":"2027-01-11","end":"2027-01-16","aliases":["Adelaide"]},
   {"tour":"WTA","name":"Adelaide International","city":"Adelaide","country":"Australia","category":"WTA 500","surface":"Hard","start":"2027-01-11","end":"2027-01-16","aliases":["Adelaide"]},
   {"tour":"WTA","name":"Hobart International","city":"Hobart","country":"Australia","category":"WTA 250","surface":"Hard","start":"2027-01-11","end":"2027-01-16","aliases":["Hobart","Hobart International Tennis"]},
   {"tour":"ATP","name":"Australian Open","city":"Melbourne","country":"Australia","category":"Grand Slam","surface":"Hard","start":"2027-01-17","end":"2027-01-31","aliases":["Australian Open","AO","Melbourne"]},
-  {"tour":"WTA","name":"Australian Open","city":"Melbourne","country":"Australia","category":"Grand Slam","surface":"Hard","start":"2027-01-17","end":"2027-01-31","aliases":["Australian Open","AO","Melbourne"]}
+  {"tour":"WTA","name":"Australian Open","city":"Melbourne","country":"Australia","category":"Grand Slam","surface":"Hard","start":"2027-01-17","end":"2027-01-31","aliases":["Australian Open","AO","Melbourne"]},
+  {"tour":"ATP","name":"Open Occitanie","city":"Montpellier","country":"France","category":"ATP 250","surface":"Indoor hard","start":"2027-02-01","end":"2027-02-07","aliases":["Open Sud de France","Montpellier"]},
+  {"tour":"WTA","name":"Abu Dhabi Open","city":"Abu Dhabi","country":"UAE","category":"WTA 500","surface":"Hard","start":"2027-02-01","end":"2027-02-07","aliases":["Mubadala Abu Dhabi Open","Abu Dhabi"]},
+  {"tour":"WTA","name":"Ostrava Open","city":"Ostrava","country":"Czechia","category":"WTA 250","surface":"Indoor hard","start":"2027-02-01","end":"2027-02-07","aliases":["AGEL Open","Ostrava"]},
+  {"tour":"WTA","name":"Transylvania Open","city":"Cluj-Napoca","country":"Romania","category":"WTA 250","surface":"Indoor hard","start":"2027-02-01","end":"2027-02-07","aliases":["Transylvania Open","Cluj-Napoca","Cluj"]},
+  {"tour":"WTA","name":"Qatar Open","city":"Doha","country":"Qatar","category":"WTA 1000","surface":"Hard","start":"2027-02-07","end":"2027-02-14","aliases":["Qatar TotalEnergies Open","Qatar Ladies Open","Doha"]},
+  {"tour":"ATP","name":"ABN AMRO Open","city":"Rotterdam","country":"Netherlands","category":"ATP 500","surface":"Indoor hard","start":"2027-02-08","end":"2027-02-14","aliases":["ABN AMRO Open","Rotterdam Open","Rotterdam"]},
+  {"tour":"ATP","name":"Argentina Open","city":"Buenos Aires","country":"Argentina","category":"ATP 250","surface":"Clay","start":"2027-02-08","end":"2027-02-14","aliases":["IEB+ Argentina Open","Buenos Aires"]},
+  {"tour":"ATP","name":"Dallas Open","city":"Dallas","country":"USA","category":"ATP 500","surface":"Indoor hard","start":"2027-02-08","end":"2027-02-14","aliases":["NEXO Dallas Open","Dallas"]}
  ]
 }
